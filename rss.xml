@@ -4,7 +4,7 @@
         <description><![CDATA[Créateur indépendant de projets open-source]]></description>
         <link>https://johackim.com</link>
         <generator>Next.js</generator>
-        <lastBuildDate>Tue, 17 Nov 2026 13:55:28 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 25 Nov 2026 01:20:03 GMT</lastBuildDate>
         <webfeeds:icon>https://johackim.com/profile.jpg</webfeeds:icon>
         <atom:link href="https://johackim.com/rss.xml" rel="self" type="application/rss+xml"/>
         <item>
@@ -29,51 +29,6 @@
 <h2>1. Distribution</h2>
 <p>La première méthode consiste à remplacer Android par une distribution Linux.</p>
 <p>Il existe plusieurs distributions Linux pour smartphone :</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <table><thead><tr><th>OS</th><th>Base</th><th>Kernel</th></tr></thead><tbody><tr><td><a href="https://ubuntu-touch.io/">Ubuntu Touch</a></td><td>Ubuntu</td><td>Android (via Halium)</td></tr><tr><td><a href="https://droidian.org/">Droidian</a></td><td>Debian</td><td>Android (via Halium)</td></tr><tr><td><a href="https://sailfishos.org/">Sailfish OS</a></td><td>Mer/Nemo/MeeGo</td><td>Android (via Halium)</td></tr><tr><td><a href="https://postmarketos.org/">postmarketOS</a></td><td>Alpine Linux</td><td>Linux Mainline</td></tr><tr><td><a href="https://mobian-project.org/">Mobian</a></td><td>Debian</td><td>Linux Mainline</td></tr><tr><td><a href="https://pureos.net">PureOS</a></td><td>Debian</td><td>Linux Mainline</td></tr><tr><td><a href="https://mobile-nixos.github.io/">Mobile NixOS</a></td><td>NixOS</td><td>Linux Mainline</td></tr></tbody></table>
 <p>Le problème avec cette méthode, c&#x27;est qu&#x27;elle est actuellement compatible avec très peu de smartphones :</p>
 <ul>
@@ -126,51 +81,6 @@
 </ol>
 <p>Les méthodes LXC et chroot nécessitent d&#x27;avoir les <strong>privilèges root</strong> de son smartphone avec un outil comme <a href="https://github.com/topjohnwu/Magisk/">Magisk</a> ou <a href="https://kernelsu.org">KernelSU</a>.</p>
 <p>Pour utiliser ces méthodes, il existe ces outils clés en main :</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <table><thead><tr><th>Outil</th><th>Méthode</th><th>Root</th></tr></thead><tbody><tr><td><a href="https://userland.tech">UserLAnd</a></td><td>Proot</td><td>Non</td></tr><tr><td><a href="https://github.com/termux/proot-distro">Proot-distro</a></td><td>Proot</td><td>Non</td></tr><tr><td><a href="https://github.com/localdesktop/localdesktop">Local Desktop</a></td><td>Proot</td><td>Non</td></tr><tr><td><a href="https://github.com/Linux-on-droid/vendor_lindroid">Lindroid</a></td><td>LXC</td><td>Oui</td></tr><tr><td><a href="https://github.com/meefik/linuxdeploy">Linux Deploy</a></td><td>Chroot</td><td>Oui</td></tr><tr><td><a href="https://andronix.app">Andronix</a></td><td>Proot ou Chroot</td><td>Optionnel</td></tr><tr><td><a href="https://github.com/exalab/anlinux-app">AnLinux</a></td><td>Proot ou Chroot</td><td>Optionnel</td></tr></tbody></table>
 <h2>3. Virtualisation</h2>
 <p>La troisième méthode consiste à installer Linux dans une <strong>machine virtuelle</strong> à l&#x27;intérieur d&#x27;Android.</p>
@@ -205,60 +115,6 @@
 <p>L&#x27;inconvénient, c&#x27;est qu&#x27;il ne s&#x27;agit pas d&#x27;un environnement Linux complet, il n&#x27;y a pas <a href="https://systemd.io">systemd</a> ou <a href="https://docker.com">Docker</a> et on est limité aux paquets de Termux.</p>
 <h2>Conclusion</h2>
 <p>Voici un tableau comparatif des 4 méthodes :</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <table><thead><tr><th>Critère</th><th>1. Distribution</th><th>2. Conteneur</th><th>3. Virtualisation</th><th>4. Termux Native</th></tr></thead><tbody><tr><td>Apps Android conservées</td><td>(✓) avec Waydroid</td><td>✓</td><td>✓</td><td>✓</td></tr><tr><td>Vrai OS Linux</td><td>(✓) sans Halium</td><td>(✓)</td><td>✓</td><td>x</td></tr><tr><td>Sans root</td><td>✓</td><td>(✓)</td><td>(✓)</td><td>✓</td></tr><tr><td>Compatibilité smartphones</td><td>x</td><td>✓</td><td>x</td><td>✓</td></tr><tr><td>Systemd / Docker</td><td>✓</td><td>x</td><td>✓</td><td>x</td></tr><tr><td>Custom OS (Arch, etc.)</td><td>(✓)</td><td>✓</td><td>✓</td><td>x</td></tr></tbody></table>
 <p>Actuellement, en mai 2026, je n&#x27;ai pas encore trouvé de méthode stable et durable d&#x27;installer Linux sur un smartphone.</p>
 <p>Pour le moment je reste sur <a href="https://johackim.com/installer-lineage-os-sur-un-samsung-galaxy-j3-2016" title="LineageOS">LineageOS</a> en attendant qu&#x27;une solution me permette de pouvoir réellement remplacer mon ordinateur.</p>
@@ -892,54 +748,8 @@ Tapez <code>archinstall</code> pour lancer l&#x27;installeur
 <p>Vous pouvez aussi noter le degré de croyance de chaque pensée alternative sur une échelle de 0 à 100%.</p>
 <h2>6. Exemple de journal de pensée</h2>
 <p>Voici un exemple de journal de pensée :</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <table><thead><tr><th>Déclencheur</th><th>Émotion</th><th>Comportement</th><th>Pensée automatique</th><th>Pensée alternative</th></tr></thead><tbody><tr><td>Un ami ne m&#x27;a pas répondu</td><td>Tristesse</td><td>M&#x27;isoler</td><td>Il ne m&#x27;aime pas</td><td>Il est peut-être occupé</td></tr><tr><td>Un collègue m&#x27;a critiqué</td><td>Colère</td><td>M&#x27;énerver</td><td>Il est méchant</td><td>Il a peut-être eu une mauvaise journée</td></tr><tr><td>...</td><td>...</td><td>...</td><td>...</td><td>...</td></tr></tbody></table>
 <p>Vous pouvez ajouter ces 2 colonnes supplémentaires pour noter les preuves pour et contre chaque pensée automatique :</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
 <table><thead><tr><th>Preuve pour</th><th>Preuve contre</th></tr></thead><tbody><tr><td>...</td><td>...</td></tr></tbody></table>
 <hr/>
 <p>Références :</p>
@@ -4378,46 +4188,6 @@ make stable # beta ou alpha
 make start
 </code></pre>
 <p>Et voici les packages a installer selon votre <strong>carte graphique</strong> et votre <strong>distribution linux</strong> :</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <table><thead><tr><th>Distribution Linux</th><th>Carte graphique</th><th>Package</th></tr></thead><tbody><tr><td>Arch Linux</td><td>Intel</td><td><code>libva-intel-driver</code></td></tr><tr><td>Arch Linux</td><td>NVIDIA</td><td><code>nouveau-fw</code></td></tr><tr><td>Arch Linux</td><td>AMD</td><td><code>mesa-vdpau</code></td></tr><tr><td>Ubuntu</td><td>Intel</td><td><code>intel-media-va-driver-non-free</code></td></tr><tr><td>Ubuntu</td><td>NVIDIA</td><td><a href="https://gitlab.com/aar642/libva-vdpau-driver">libva-vdpau-driver</a></td></tr><tr><td>Ubuntu</td><td>AMD</td><td><code>vdpau-va-driver</code> ou <code>mesa-va-drivers</code></td></tr></tbody></table>
 <p>Personnellement; je suis sur Arch Linux, du coup j&#x27;installe ce driver :</p>
 <pre><code class="language-bash">sudo pacman -S libva-intel-driver
@@ -4554,26 +4324,6 @@ apt install -y shadowusb
             <webfeeds:featuredImage url="https://johackim.com/covers/la-formule-r.o.t.jpg"/>
             <content:encoded><![CDATA[<p>Si vous n&#x27;êtes pas créatif pour trouver un titre, le copywriter Neville Medhora à inventé la formule R.O.T (Résultats - Objections - Temps).</p>
 <p>Exemples :</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <table><thead><tr><th>Résultats qu&#x27;ils souhaitent</th><th>Objections</th><th>Période de temps</th></tr></thead><tbody><tr><td>Apprendre à parler espagnol</td><td>Même si vous n&#x27;êtes pas bon en anglais</td><td>En 20 jours</td></tr><tr><td>Figurer dans la liste des best-sellers du New York Times</td><td>Même si vous n&#x27;avez pas beaucoup d&#x27;adeptes</td><td>Cette année</td></tr></tbody></table>
 <p>Vous pouvez mixer la formule si vous le souhaitez ; R.O.T, T.O.R, T.R, etc...</p>
 <hr/>
@@ -7222,31 +6972,6 @@ Toujours renseigner les <strong>références</strong> d&#x27;une note.
 <p>Il peut y avoir des variances selon si le prix est par mois ou pas année, mais l&#x27;utilisateur accède à toutes les fonctionnalités.</p>
 <p>C&#x27;est plus facile à vendre, car il n&#x27;existe qu&#x27;un modèle de prix, ce qui génère moins de confusions.</p>
 <p>C&#x27;est aussi un modèle qui a l&#x27;avantage d&#x27;être prédictible.</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <table><thead><tr><th>Avantages</th><th>Inconvénients</th></tr></thead><tbody><tr><td>Facilité de communication</td><td>Inflexible</td></tr><tr><td>Simple</td><td>Pas d&#x27;expansions</td></tr><tr><td>Prévisible</td><td></td></tr><tr><td>Diversifié</td><td></td></tr></tbody></table>
 <h2>Usage-based pricing</h2>
 <blockquote>
@@ -7257,27 +6982,6 @@ Toujours renseigner les <strong>références</strong> d&#x27;une note.
 <p>Plus vous utiliser un service (ex: une api, un espace de stockage), plus vous payer. Et inversement, moins vous utiliser un service moins vous payer.</p>
 <p>Vous pouvez être facturé par chaque envoie d&#x27;email, par un appel à une API, etc...</p>
 <p>Ou être facturé sur un pourcentage de vos revenus.</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <table><thead><tr><th>Avantages</th><th>Inconvénients</th></tr></thead><tbody><tr><td>Facile à comprendre</td><td>Pas de lien direct avec la valeur</td></tr><tr><td>Non-discriminatoire</td><td>Non prévisible</td></tr><tr><td>Vous évoluez en même temps qu&#x27;eux</td><td>Encourage la frugalité</td></tr></tbody></table>
 <h2>Tier-based pricing</h2>
 <p>Ex: <a href="https://kinsta.com/fr/plans/">Kinsta</a>, <a href="https://fomo.com/pricing">Fomo</a>.</p>
@@ -7286,27 +6990,6 @@ Toujours renseigner les <strong>références</strong> d&#x27;une note.
 </blockquote>
 <p>Ce modèle présente différentes version du produit avec des fonctionnalités différentes pour un prix différent.</p>
 <p>Le noms des différents tiers doit être claire et explicite pour éviter les confusions.</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <table><thead><tr><th>Avantages</th><th>Inconvénients</th></tr></thead><tbody><tr><td>Attrait pour plusieurs types de clients</td><td>Potentiellement confus</td></tr><tr><td>Potentiel d&#x27;expansion</td><td>Compliqué</td></tr><tr><td>Similaire à la tarification à l&#x27;usage</td><td>Analyses difficiles</td></tr></tbody></table>
 <h2>User-based pricing</h2>
 <blockquote>
@@ -7316,81 +6999,18 @@ Toujours renseigner les <strong>références</strong> d&#x27;une note.
 <p>Les clients sont facturé par nombre d&#x27;utilisateurs.</p>
 <p>Ce modèle doit uniquement être utilisé pour les produits avec une expérience unique qui varie selon la personne qui utilise le compte.</p>
 <p>Sinon les utilisateurs vont probalement se partagé un seul identifiant, ce qui peut faire perdre un certain nombre de revenus.</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <table><thead><tr><th>Avatanges</th><th>Invonvénients</th></tr></thead><tbody><tr><td>Facile à comprendre</td><td>Décourage l&#x27;adoption</td></tr><tr><td>Revenue scales with company adoption</td><td>L&#x27;utilisation par les utilisateurs peut varier</td></tr><tr><td>Prévisible</td><td>Contraction des revenus</td></tr></tbody></table>
 <h2>Feature-based pricing</h2>
 <blockquote>
 <p>X (99€ / mois), Y (49€ / mois), Z (59€ / mois)</p>
 </blockquote>
 <p>Ex: <a href="https://intercom.com/pricing">Intercom</a>, <a href="https://baremetrics.com/pricing">baremetrics</a></p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <table><thead><tr><th>Avantages</th><th>Inconvénients</th></tr></thead><tbody><tr><td>Voie de l&#x27;expansion</td><td>Réticence à payer plus</td></tr><tr><td>Focus sur le marketing</td><td>&quot;Add-on&quot; peut avoir une connotation négative</td></tr><tr><td>Modularité</td><td></td></tr></tbody></table>
 <h2>Credit-based pricing</h2>
 <blockquote>
 <p>$9 for 4 books a month</p>
 </blockquote>
 <p>Ex: <a href="https://amazon.com/gp/help/customer/display.html?nodeId=202162280">Audible</a></p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <table><thead><tr><th>Avantages</th><th>Inconvénients</th></tr></thead><tbody><tr><td>Facturé avant utilisation</td><td>Probabilité plus élevée de remboursement</td></tr><tr><td>Simple</td><td>Surplus si on ne l&#x27;utilise pas régulièrement</td></tr><tr><td>Décourage la frugalité</td><td></td></tr></tbody></table>
 <h2>Hybrid pricing</h2>
 <p>Ex: Drift</p>
@@ -7399,23 +7019,6 @@ Toujours renseigner les <strong>références</strong> d&#x27;une note.
 </blockquote>
 <p>Ex: <a href="https://drift.com/pricing/#plan-comparison">Drift</a>, <a href="https://appcues.com/pricing">Appcues</a>.</p>
 <p>C&#x27;est le modèle qui mixe tous les modèles de prix.</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <table><thead><tr><th>Avantages</th><th>Inconvénients</th></tr></thead><tbody><tr><td>Se différencier des concurrents</td><td>Devient rapidement complexe</td></tr><tr><td>Possibilités d&#x27;expansion multiples</td><td>Peut être trop, pour trop de monde</td></tr></tbody></table>
 <hr/>
 <p>Références :</p>
@@ -9462,87 +9065,6 @@ traefik:2.4.8 --providers.docker=true
 </ul>
 <h2>Plugins</h2>
 <p>Obsidian offre la possibilité d&#x27;étendre ses fonctionnalités avec des plugins :</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <table><thead><tr><th>Plugin</th><th>Description</th></tr></thead><tbody><tr><td><a href="https://github.com/lynchjames/obsidian-mind-map">Mindmap</a></td><td>Créer des mindmaps</td></tr><tr><td><a href="https://github.com/mgmeyers/obsidian-kanban">Kanban</a></td><td>Créer des boards kanban</td></tr><tr><td><a href="https://github.com/tgrosinger/advanced-tables-obsidian">Avanced-tables</a></td><td>Simplifier l&#x27;édition des tableaux</td></tr><tr><td><a href="https://github.com/lynchjames/note-refactor-obsidian">Note-refactor</a></td><td>Séparer une note en plusieurs notes</td></tr><tr><td><a href="https://github.com/pyrochlore/obsidian-tracker">Tracker</a></td><td>Collecter des données à afficher des graphiques</td></tr><tr><td><a href="https://github.com/st3v3nmw/obsidian-spaced-repetition">Flashcards</a></td><td>Créer des Flashcards</td></tr><tr><td><a href="https://github.com/deathau/sliding-panes-obsidian">Andy Matuschak Mode</a></td><td>Activer le mode d&#x27;affichage Andy Matuschak</td></tr><tr><td><a href="https://github.com/phibr0/obsidian-charts">Obsidian Charts</a></td><td>Créer des graphiques</td></tr><tr><td><a href="https://github.com/blacksmithgu/obsidian-dataview">Dataview</a></td><td>Créer des tableaux basées sur ses notes</td></tr><tr><td><a href="https://github.com/schemar/obsidian-tasks">Tasks</a></td><td>Gérer ses tâches</td></tr><tr><td><a href="https://github.com/hipstersmoothie/obsidian-plugin-toc">Toc</a></td><td>Créer automatiquement un sommaire</td></tr><tr><td><a href="https://github.com/pjeby/tag-wrangler">Tag-wrangler</a></td><td>Améliorer la gestion des tags</td></tr><tr><td><a href="https://github.com/zsviczian/obsidian-excalidraw-plugin">Excalidraw</a></td><td>Dessiner sur Obsidian</td></tr><tr><td><a href="https://github.com/Richardsl/heatmap-calendar-obsidian">Heatmap calendar</a></td><td>Afficher un calendrier comme Github Activity</td></tr><tr><td><a href="https://github.com/nothingislost/obsidian-hover-editor">Hover Editor</a></td><td>Améliorer le mode prévisualisation des liens</td></tr><tr><td><a href="https://publish.obsidian.md/hub/02+-+Community+Expansions/02.05+All+Community+Expansions/CSS+Snippets/Alternate+Checkboxes+(SlRvb)">Alternative Checkboxes</a></td><td>Design pour améliorer les checkboxes</td></tr><tr><td><a href="https://github.com/platers/obsidian-linter/">Obsidian linter</a></td><td>Linter markdown</td></tr><tr><td><a href="https://github.com/Quorafind/Obsidian-Surfing">Surfing</a></td><td>Navigateur web intégré à Obsidian</td></tr></tbody></table>
 <h2>Sécurité</h2>
 <p>D&#x27;un point de vue sécurité, voilà ce qui est affiché sur la page d&#x27;accueil d&#x27;Obsidian :</p>
@@ -10119,35 +9641,6 @@ Genius: The Life And Science of Richard Feynman (page 409). <a href="#user-conte
 </ul>
 <h3>Étape 3 : Explorez les intersections pour trouver des problèmes</h3>
 <p>Remplissez maintenant le tableau qui suit, en répondant à ces questions sur chacun des projets ou rôles, et en recherchant des opportunités pour créer des produits qui résoudraient ces inefficacités.</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <table><thead><tr><th>Projets</th><th>J&#x27;ai passé beaucoup de temps sur</th><th>J&#x27;ai dépensé beaucoup d&#x27;argent sur</th><th>Processus frustrants</th></tr></thead><tbody><tr><td>#1</td><td></td><td></td><td></td></tr><tr><td>#2</td><td></td><td></td><td></td></tr><tr><td>#3</td><td></td><td></td><td></td></tr></tbody></table>
 <p>Voici deux conseils supplémentaires pour vous lorsque vous recherchez des opportunités :</p>
 <ul>
@@ -10320,31 +9813,6 @@ Genius: The Life And Science of Richard Feynman (page 409). <a href="#user-conte
 </ul>
 <h3>Étape 2 : Recherchez les sujets pertinents pour votre audience</h3>
 <p>Exemples :</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <table><thead><tr><th>Audience</th><th>Mots-clés recherchés</th></tr></thead><tbody><tr><td>Personnes souffrant d&#x27;un mal de dos</td><td>Douleur dorsale, claquage des muscles du dos</td></tr><tr><td>Employés à distance</td><td>Travail à distance, productivité, bureau à domicile</td></tr><tr><td>Les auteurs de livres indépendants</td><td>autoédition</td></tr><tr><td>Vegans</td><td>Véganisme, alimentation à base de plantes</td></tr></tbody></table>
 <h3>Étape 3 : Identifiez les problèmes que les gens cherchent à résoudre</h3>
 <p>Dans les résultats, vous verrez les problèmes que les gens cherchent à résoudre ou les solutions qu&#x27;ils recherchent.</p>
@@ -10357,31 +9825,6 @@ Genius: The Life And Science of Richard Feynman (page 409). <a href="#user-conte
 </ul>
 <h2>Identifier les problèmes de votre audience</h2>
 <h3>Étape 1 : mettez votre liste d&#x27;audience dans un tableau</h3>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <table><thead><tr><th>Audience</th><th>Problèmes</th><th>Idées de produit</th></tr></thead><tbody><tr><td>Coworkers</td><td></td><td></td></tr><tr><td>Auteurs auto édités</td><td></td><td></td></tr><tr><td>Cyclistes</td><td></td><td></td></tr></tbody></table>
 <h3>Étape 2 : Explorez les problèmes qu&#x27;ils rencontrent</h3>
 <p>Dans la deuxième colonne, nous voulons lister les problèmes qu&#x27;ils pourraient rencontrer.</p>
@@ -10391,26 +9834,6 @@ Genius: The Life And Science of Richard Feynman (page 409). <a href="#user-conte
 <li>Google - commencez par rechercher sur Google «pourquoi [l&#x27;activité] est mauvaise». Avec le cyclisme, vous pouvez rechercher: «pourquoi le cyclisme est mauvais…» et voir quels problèmes sont signalés sur Google lorsqu&#x27;il remplit automatiquement le reste de la phrase. Avec cette technique, vous obtenez un aperçu immédiat des problèmes que les gens rencontrent et recherchent ; il vous montre rapidement les problèmes dont votre public est conscient.</li>
 </ul>
 <h3>Étape 3 : Dressez la liste des idées pour résoudre ces problèmes</h3>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <table><thead><tr><th>Audience</th><th>Problèmes</th><th>Idées de produit</th></tr></thead><tbody><tr><td>Coworkers</td><td>On ne peut pas laisser d&#x27;objets pendant la nuit (un clavier, un sac).</td><td>B2B : Construire des casiers prêts à l&#x27;emploi que les espaces de travail peuvent facilement installer pour les membres et facturer sur la base d&#x27;un tarif journalier, créant ainsi un nouveau facteur de différenciation ou de revenu.</td></tr><tr><td>Auteurs auto édités</td><td>Élargir la portée de votre livre</td><td>De nombreuses bibliothèques acceptent les demandes d&#x27;achat de livres des membres de la bibliothèque. Construisez un service que les auteurs pourraient intégrer à leur site web et grâce auquel les lecteurs pourraient demander le livre à leur bibliothèque locale.   Cela est particulièrement utile pour le public étudiant qui, autrement, ne pourrait pas se permettre d&#x27;acheter le livre.</td></tr></tbody></table>
 <h2>Vendre des pioches aux mineurs d&#x27;or</h2>
 <p>Lorsque vous voyez une tendance émerger, votre premier instinct pourrait être de vous y plonger. Souvent, cependant, une meilleure stratégie consiste à servir les personnes ou les entreprises qui font partie de la tendance ; vendre les pioches plutôt que d’exploiter l’or.</p>
@@ -10436,31 +9859,6 @@ Genius: The Life And Science of Richard Feynman (page 409). <a href="#user-conte
 <li><a href="https://scholar.google.com/">scholar.google.com</a></li>
 </ul>
 <h3>Étape 2 : Recherchez les sujets pertinents pour votre public</h3>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <table><thead><tr><th>Audience</th><th>Mots-clés recherchés</th></tr></thead><tbody><tr><td>Personnes souffrant d&#x27;un mal de dos</td><td>Douleur dorsale, claquage des muscles du dos</td></tr><tr><td>Employés à distance</td><td>Travail à distance, productivité, bureau à domicile</td></tr><tr><td>Les auteurs de livres indépendants</td><td>autoédition</td></tr><tr><td>Vegans</td><td>Véganisme, alimentation à base de plantes</td></tr></tbody></table>
 <h3>Étape 3 : Résolvez les problèmes exposés dans la recherche</h3>
 <p><strong>Comment la qualité de l&#x27;air affecte la productivité</strong> :</p>
@@ -10505,259 +9903,6 @@ Genius: The Life And Science of Richard Feynman (page 409). <a href="#user-conte
 <li><strong>White label</strong> - produire des produits qui pourraient être distribués par d&#x27;autres personnes avec leur marque. (Teespring, Printful)</li>
 </ul>
 <h3>Étape 2 : Créez une matrice à l&#x27;aide de votre liste d&#x27;audience</h3>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <table><thead><tr><th>Composants de business modèles</th><th>Audience #1</th><th>Audience #2</th><th>Audience #3</th><th>Audience #4</th><th>Audience #5</th></tr></thead><tbody><tr><td>Add-on</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Advertising</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Access over ownership</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Brand trust production</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Certification and compliance</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Community building</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Customer loyalty</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Direct-to-consumer</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Disintermediation</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>eCommerce</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Experience</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Embedded social enterprises</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Flat fee</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Fractional ownership</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>High-quality content</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Integrator</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Lower barriers to entry</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Lead generations</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Long-tail</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Lock-in</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Luxury experience</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Marketplace</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Peer-to-peer</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Pay-as-you-go</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Research</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Referral</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Rent instead of buy</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Spare change use</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Subscription</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>White label</td><td></td><td></td><td></td><td></td><td></td></tr></tbody></table>
 <h3>Étape 3 : Trouvez des idées de produits dans les intersections</h3>
 <p>Explorer les intersections entre les composants et vos audiences.</p>
@@ -10819,99 +9964,6 @@ Genius: The Life And Science of Richard Feynman (page 409). <a href="#user-conte
 <li>Produire des services bureaucratiques ou juridiques</li>
 </ul>
 <h3>Étape 2 : Créez une matrice combinant les modèles de produits et votre liste d&#x27;audience</h3>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <table><thead><tr><th>Product Models</th><th>Audience #1</th><th>Audience #2</th><th>Audience #3</th><th>Audience #4</th><th>Audience #4</th></tr></thead><tbody><tr><td>DIY kits</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Analytics tools</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Version control and collaboration tools</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Planners</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Comparison websites and tools</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Sustainable alternatives</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Curation products</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>From digital to physical</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Review websites</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Productize bureaucratic or legal services</td><td></td><td></td><td></td><td></td><td></td></tr></tbody></table>
 <h3>Étape 3 : Rechercher des opportunités</h3>
 <h2>Où trouver plus d&#x27;idées</h2>
@@ -10948,47 +10000,6 @@ Genius: The Life And Science of Richard Feynman (page 409). <a href="#user-conte
 </ul>
 <h2>Comment hiérarchiser nos idées</h2>
 <h3>Étape 1 : Définissez vos objectifs</h3>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <table><thead><tr><th></th><th>Weekend project</th><th>Boostrapped business</th><th>Multimillion-dollar company</th></tr></thead><tbody><tr><td>Profits</td><td>💲</td><td>💲💲</td><td>💲💲💲</td></tr><tr><td>Taille de l&#x27;équipe</td><td>🌚</td><td>🌚🌚</td><td>🌚🌚🌚</td></tr><tr><td>Compétences</td><td>🔧</td><td>🔧🔧</td><td>🔧🔧🔧</td></tr><tr><td>Financement</td><td>💲</td><td>💲💲</td><td>💲💲💲</td></tr><tr><td>Temps</td><td>⌚</td><td>⌚⌚</td><td>⌚⌚⌚</td></tr></tbody></table>
 <h3>Étape 2 : Évaluer l&#x27;adéquation avec votre personnalité</h3>
 <p>Vous avez maintenant une liste d&#x27;idées qui correspondent au type d&#x27;entreprise que vous souhaitez créer. Alors que nous venons de les évaluer par rapport à des exigences, nous voulons nous assurer que notre idée correspond à notre personnalité.</p>
@@ -11429,31 +10440,6 @@ Genius: The Life And Science of Richard Feynman (page 409). <a href="#user-conte
 <p>L&#x27;innovation-valeur ne se produit que lorsque l&#x27;entreprise met ses efforts d&#x27;innovation en phase avec ses impératifs en matière d&#x27;utilité, de prix et de coûts.</p>
 <p><img src="https://i.imgur.com/eR23uST.jpg" alt="Innovation valeur"/></p>
 <p>Il s&#x27;agit de mener de front la réduction des coûts et l&#x27;augmentation de la valeur pour l&#x27;acheteur.</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <table><thead><tr><th>Stratégie océan rouge</th><th>Stratégie océan bleu</th></tr></thead><tbody><tr><td>Agir au sein de l&#x27;espace stratégique existant</td><td>Créer un espace stratégique nouveau</td></tr><tr><td>Exploiter la demande existante</td><td>Créer et conquérir une demande nouvelle</td></tr><tr><td>Accepter l&#x27;arbitrage entre valeur et domination par les coûts</td><td>Sortir de l&#x27;arbitrage entre valeur et domination par les coûts</td></tr><tr><td>Mettre l&#x27;ensemble des activités de l&#x27;entreprise en conformité avec son choix stratégique de différenciation ou de domination par les coûts</td><td>Mettre l&#x27;ensemble des activités de l&#x27;entreprise en conformité avec son choix stratégique de différenciation et de domination par les coûts</td></tr></tbody></table>
 <h2>Le canevas stratégique</h2>
 <p>Le canevas stratégique est à la fois un diagnostic et un outil d&#x27;action.</p>
@@ -12219,49 +11205,11 @@ Taux de conversion (%) = (Total d&#x27;acheteurs / Total de visiteurs) x 100
 </blockquote>
 <p>On n&#x27;achète pas une perceuse, on achète un trou. On n&#x27;achète pas une robe, mais une image.</p>
 <h2>Exemples de fonctions et bénéfices</h2>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <table><thead><tr><th>Fonctions</th><th>Bénéfices</th></tr></thead><tbody><tr><td>Ce programme de nutrition détaille tous les aliments et ingrédients que vous avez besoin d&#x27;acheter.</td><td>Ce programme de nutrition vous montre exactement ce dont vous avez besoin de manger pour maximiser votre perte de poids.</td></tr><tr><td>Cet ordinateur a 16Go de Ram et un processeur de dernière génération.</td><td>Cet ordinateur ultra performant vous permettra de naviguer plus vite sur internet et de ne plus perdre de temps sur vos tâches quotidiennes.</td></tr><tr><td>Obtenez 50 000 points en vous inscrivant au programme de notre compagnie aérienne.</td><td>Obtenez de quoi gagner deux billets aller-retour gratuits vers n&#x27;importe où aux États-Unis.</td></tr><tr><td>Ce crayon est un cylindre en bois.</td><td>Ce crayon peut être réaffûté aussi souvent que vous le souhaitez pour assurer une écriture claire.</td></tr></tbody></table>
 <h2>Le bénéfice dans le bénéfice</h2>
 <p>Parfois les bénéfices ne suffisent pas, il faut aller chercher plus loin que simplement décrire le(s) bénéfice(s) de notre produit.</p>
 <p>Pour ça on cherche <strong>le bénéfice dans le bénéfice</strong>.</p>
 <p>Exemple :</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
 <table><thead><tr><th>Bénéfice</th><th>Bénéfice dans le bénéfice</th></tr></thead><tbody><tr><td>Ce guide d&#x27;investissement immobilier  vous rapportera un revenu passif.</td><td>Ce guide vous aidera à gagner de l&#x27;argent  afin que vous puissiez prendre des vacances, payer une bourse d&#x27;études, acheter un nouveau bateau, une maison, etc...</td></tr></tbody></table>
 <h2>Doit-on laisser de côté les fonctions ?</h2>
 <p>Les deux vont ensemble, chaque produit (ou service) que vous vendez comporte à la fois des fonctions et des bénéfices.</p>
@@ -13999,67 +12947,6 @@ openvpn dockvpn.ovpn
 <p>Avant tout chose, je tiens à préciser que si vous souhaitez garder votre vie privée, il vaut mieux ne pas utiliser Google du tout, pour ça il existe des <a href="https://degooglisons-internet.org/alternative?l=fr">alternatives proposées par Framasoft pour chaque service de Google</a>.</p>
 <h2>Google sait tout sur nous</h2>
 <p>Une manière simple et rapide de présenter Google est de montrer la liste de leurs produits suivie des données collectées par chacun d&#x27;entre eux. Attention, ça peut faire peur.</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <table><thead><tr><th>Produit</th><th>Données collectées</th></tr></thead><tbody><tr><td>Google Search (moteur de recherche)</td><td>Questionnements de l’utilisateur et ses centres d’intérêt, ses recherches commerciales ou de voyage.</td></tr><tr><td>Gmail</td><td>Contenu des emails, y compris les pièces jointes, destinataires, contacts, fréquence des échanges.</td></tr><tr><td>Google Analytics (statistiques)</td><td>Déplacement de l’internaute sur le web, liste des pages visitées, temps passé. Google peut pister les visiteurs de 88 % des sites web.Il existe une version pour les applications mobiles permettant de suivre tout ce que fait un utilisateur au sein d’une application sur son smartphone.</td></tr><tr><td>Google Maps</td><td>Lieux géographiques intéressant l’utilisateur, itinéraires prévus.</td></tr><tr><td>Smartphone Android</td><td>Déplacements géographiques, vitesse de déplacement, carnet d’adresses, historique des appels téléphoniques, des SMS, applications installées.</td></tr><tr><td>Google Calendar</td><td>Rendez-vous, lieux, dates, interlocuteurs, sujets de vos rendez-vous (personnels et/ou professionnels).</td></tr><tr><td>Google Wallet</td><td>Numéro de carte bancaire, achats en ligne.</td></tr><tr><td>Google Docs &amp; Drive</td><td>Documents bureautiques (contenu de feuilles de tableur, textes, présentations…).</td></tr><tr><td>Google Chrome (navigateur)</td><td>Mots de passe, historique des sites visités, temps passé sur les sites, fréquence de visite.</td></tr><tr><td>Google Photos</td><td>Photos, lieux de prise de vue, date et heure de la prise de vue.</td></tr><tr><td>YouTube</td><td>Vidéos vues, temps passé devant, moments où l’on fait pause, ce que l’on passe en boucle, vidéos qu’on veut regarder plus tard.</td></tr><tr><td>Google Private results (option de Google Search)</td><td>Rendez-vous, factures à payer, livraisons en attente, vols en avion, réservations d’hôtels ou de restaurants.</td></tr><tr><td>Nest (Thermostat, détecteurs, caméras)</td><td>Présence à la maison, température, qualité de l’air, consommation d’énergie.</td></tr></tbody></table>
 <hr/>
 <p>Références :</p>
@@ -14555,46 +13442,6 @@ dokku apps:create isso
 dokku config:set isso ISSO_HOST=https://blog.mondomaine.fr
 </code></pre>
 <p>D&#x27;autres paramètres existent, comme <code>ISSO_REQUIRE_EMAIL</code> qui permet de forcer le commentateur d&#x27;entrer une valeur dans le champ email :</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <table><thead><tr><th>Name</th><th>Default value</th><th>Description</th></tr></thead><tbody><tr><td><code>ISSO_HOST</code></td><td><code>http://example.com</code></td><td>It corresponds with [General] -&gt; host <a href="https://posativ.org/isso/docs/configuration/server/#general">Details</a></td></tr><tr><td><code>ISSO_NAME</code></td><td><code>comments.example.com</code></td><td>It corresponds with [General] -&gt; name <a href="https://posativ.org/isso/docs/configuration/server/#general">Details</a></td></tr><tr><td><code>ISSO_MAX_AGE</code></td><td><code>30m</code></td><td>It corresponds with [General] -&gt; max-age <a href="https://posativ.org/isso/docs/configuration/server/#general">Details</a></td></tr><tr><td><code>ISSO_REPLY_TO_SELF</code></td><td><code>false</code></td><td>It corresponds with [Guard] -&gt; reply-to-self <a href="https://posativ.org/isso/docs/configuration/server/#guard">Details</a></td></tr><tr><td><code>ISSO_REQUIRE_EMAIL</code></td><td><code>false</code></td><td>It corresponds with [Guard] -&gt; require-email <a href="https://posativ.org/isso/docs/configuration/server/#guard">Details</a></td></tr><tr><td><code>ISSO_REQUIRE_AUTHOR</code></td><td><code>false</code></td><td>It corresponds with [Guard] -&gt; require-author <a href="https://posativ.org/isso/docs/configuration/server/#guard">Details</a></td></tr></tbody></table>
 <p>En temps normal, <strong>dokku</strong> relie directement le port 80 du reverse proxy au port 80 de notre container isso grâce à la directive EXPOSE du Dockerfile, ça ne marche pas sur mon environnement, en attendant la résolution de mon <a href="https://github.com/dokku/dokku/issues/2970">issue</a> voici les commandes à exécuter :</p>
 <pre><code class="language-bash">dokku proxy:ports-add isso http:80:80
