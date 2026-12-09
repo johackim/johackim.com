@@ -48,7 +48,7 @@ Pour ça on cherche **le bénéfice dans le bénéfice**.
 
 Exemple :
 
-| Bénéfice                                                                | Bénéfice dans le bénéfice                                                                                                                    |
+| Bénéfice                                                                | Bénéfice dans le bénéfice                                                                                                                                        |
 |-------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Ce guide d'investissement immobilier  vous rapportera un revenu passif. | Ce guide vous aidera à gagner de l'argent  afin que vous puissiez prendre des vacances, payer une bourse d'études, acheter un nouveau bateau, une maison, etc... |
 

@@ -45,11 +45,15 @@ flatpak install flathub tv.kodi.Kodi
 flatpak run tv.kodi.Kodi
 ```
 
----
+## Bug barre verte
 
 J'ai une erreur de bar verte lorsque je regarde une vidéo sur Kodi via la distribution Dietpi.
 
 Je n'ai pas trouvé de fix pour le moment.
+
+## Afficher le debug
+
+Exécuter le raccourcis CTRL+MAJ+O.
 
 ---
 

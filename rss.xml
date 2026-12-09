@@ -4,7 +4,7 @@
         <description><![CDATA[Créateur indépendant de projets open-source]]></description>
         <link>https://johackim.com</link>
         <generator>Next.js</generator>
-        <lastBuildDate>Sat, 05 Dec 2026 23:05:41 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 08:31:12 GMT</lastBuildDate>
         <webfeeds:icon>https://johackim.com/profile.jpg</webfeeds:icon>
         <atom:link href="https://johackim.com/rss.xml" rel="self" type="application/rss+xml"/>
         <item>
@@ -1205,6 +1205,9 @@ mv http-probing.yaml http-probing.yaml.bak
 </code></pre>
 <h2>Débugger une requête</h2>
 <pre><code class="language-bash">echo $(tail -n1 /var/log/traefik/access.json) | cscli explain --file - --type=json --verbose
+</code></pre>
+<h2>Lister les decisions ajoutés manuellement</h2>
+<pre><code class="language-bash">cscli decisions list --origin cscli
 </code></pre>
 <h2>Installer le WAF</h2>
 <p>Créer <code>/etc/crowdsec/acquis.d/appsec.yaml</code> à côté de <code>traefik.yaml</code> :</p>
@@ -3116,13 +3119,14 @@ export PATH=$PATH:$ASDF_DATA_DIR/shims
 <p>L&#x27;extension la plus efficace pour ça est <a href="https://ublockorigin.com/fr">uBlock Origin</a>. Elle est gratuite et open-source.</p>
 <p>Une fois installé, les pubs ne seront plus affichés lorsque vous naviguez sur internet. Même les publicités vidéos sur YouTube.</p>
 <p>Et en supplément, vous pouvez installer des listes de blocage dans les paramètres de uBlock avec le bouton &quot;Import&quot; tout en bas :</p>
-<pre><code class="language-txt">https://raw.githubusercontent.com/badmojr/1Hosts/master/Lite/adblock.txt
-https://raw.githubusercontent.com/sjhgvr/oisd/refs/heads/main/abp_big.txt
+<pre><code class="language-txt">https://raw.githubusercontent.com/sjhgvr/oisd/main/abp_big.txt
+https://raw.githubusercontent.com/badmojr/1Hosts/master/Lite/adblock.txt
 https://raw.githubusercontent.com/liamengland1/miscfilters/master/antipaywall.txt
 https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/ultimate.txt
 https://raw.githubusercontent.com/yourduskquibbles/webannoyances/master/ultralist.txt
 https://raw.githubusercontent.com/liamengland1/miscfilters/master/amazonannoyances.txt
 https://raw.githubusercontent.com/laylavish/uBlockOrigin-HUGE-AI-Blocklist/main/list.txt
+https://raw.githubusercontent.com/Stevoisiak/Stevos-AI-Blocklist/main/GenAI-Blocklist.txt
 </code></pre>
 <p>Vous pouvez aussi ajouter des filtres personnalisés comme celui-ci :</p>
 <pre><code class="language-txt">x.com##[aria-label$=&quot;trending now&quot; i]
@@ -4574,6 +4578,27 @@ Repartez à l&#x27;étape 1 si vous êtes de nouveau bloqué
 <pre><code class="language-bash">sudo nextdns install -config &lt;ID&gt; -auto-activate -report-client-info
 </code></pre>
 <p>PS : Dans le cas où, la commande de démarrage ne fonctionne pas. Changez la ligne <code>listen localhost:53</code> en <code>127.0.0.1:53</code> dans le fichier de configuration <code>/etc/nextdns.conf</code>.</p>
+<h2>Blocklists</h2>
+<p>Dans l&#x27;onglet <strong>Privacy</strong>, deux listes suffisent :</p>
+<ul>
+<li><strong>NextDNS Ads &amp; Trackers</strong> : activée par défaut, à garder</li>
+<li><strong><a href="https://github.com/hagezi/dns-blocklists">HaGeZi</a> - Multi Pro</strong> : bloque beaucoup sans casser de sites</li>
+</ul>
+<p>Inutile d&#x27;en ajouter d&#x27;autres : elles se recoupent et bloquent surtout des sites légitimes par erreur.</p>
+<h2>Identifier un appareil avec systemd-resolved</h2>
+<p>Le fichier <code>/etc/resolv.conf</code> n&#x27;accepte que des IP : impossible d&#x27;y mettre le nom de votre appareil.</p>
+<p>Il vaut mieux passer par systemd-resolved, qui envoie ce nom à NextDNS de manière chiffrée.</p>
+<p>Dans <code>/etc/systemd/resolved.conf</code> :</p>
+<pre><code class="language-ini">[Resolve]
+DNS=45.90.28.0#mon_appareil-&lt;ID&gt;.dns.nextdns.io
+DNSOverTLS=yes
+Domains=~.
+</code></pre>
+<p>Puis faites pointer <code>/etc/resolv.conf</code> vers systemd-resolved :</p>
+<pre><code class="language-bash">echo &quot;nameserver 127.0.0.53&quot; | sudo tee /etc/resolv.conf
+sudo systemctl enable --now systemd-resolved
+</code></pre>
+<p>L&#x27;IP indique où se connecter, le nom après <code>#</code> indique qui vous êtes.</p>
 <h2>Configurer la page de blocage par défaut</h2>
 <p>Lorsqu’un site est bloqué par NextDNS cela redirige l&#x27;IP original sur une IP géré par NextDNS</p>
 <p>Du coup si vous voulez avoir une belle page qui s&#x27;affiche lorsqu’un site est bloqué il faut ajouter leur certificat SSL sur votre machine.</p>
@@ -6682,47 +6707,6 @@ webfsd -F -p 5000
 </ul>]]></content:encoded>
         </item>
         <item>
-            <title><![CDATA[Générer dynamiquement des images avec node-canvas]]></title>
-            <description><![CDATA[Pour générer des images de manière dynamique en Node.js, il existe la librairie node-canvas : Lorsque j'exécute ce script (node script.js), une image avec un…]]></description>
-            <link>https://johackim.com/generer-dynamiquement-des-images-avec-node-canvas?utm_source=rss&amp;utm_medium=rss</link>
-            <guid isPermaLink="false">https://johackim.com/generer-dynamiquement-des-images-avec-node-canvas</guid>
-            <dc:creator><![CDATA[johackim]]></dc:creator>
-            <pubDate>Mon, 05 Jul 2021 16:31:00 GMT</pubDate>
-            <media:content url="https://johackim.com/covers/generer-dynamiquement-des-images-avec-node-canvas.jpg" medium="image"/>
-            <webfeeds:featuredImage url="https://johackim.com/covers/generer-dynamiquement-des-images-avec-node-canvas.jpg"/>
-            <content:encoded><![CDATA[<p>Pour générer des images de manière dynamique en Node.js, il existe la librairie <code>node-canvas</code> :</p>
-<pre><code class="language-bash">yarn add -D canvas canvas-txt
-</code></pre>
-<pre><code class="language-js">// script.js
-const fs = require(&#x27;fs&#x27;);
-const { createCanvas } = require(&#x27;canvas&#x27;);
-const { default: canvasTxt } = require(&#x27;canvas-txt&#x27;);
-
-const createImage = (text, path = &#x27;image.jpg&#x27;, width = 1600, height = 900) =&gt; {
-    const canvas = createCanvas(width, height);
-    const ctx = canvas.getContext(&#x27;2d&#x27;);
-
-    ctx.fillStyle = &#x27;#101827&#x27;;
-    ctx.fillRect(0, 0, width, height);
-
-    canvasTxt.fontSize = 72;
-    canvasTxt.fontWeight = 500;
-    canvasTxt.font = &#x27;Roboto&#x27;;
-    canvasTxt.align = &#x27;center&#x27;;
-    canvasTxt.vAlign = &#x27;middle&#x27;;
-    ctx.fillStyle = &#x27;#E5E7EB&#x27;;
-    canvasTxt.drawText(ctx, text, 0, canvas.height / 4, canvas.width - 10, canvas.height / 2);
-
-    const buffer = canvas.toBuffer(&#x27;image/jpeg&#x27;);
-    fs.writeFileSync(path, buffer);
-};
-
-createImage(&#x27;Hello World!&#x27;);
-</code></pre>
-<p>Lorsque j&#x27;exécute ce script (<code>node script.js</code>), une image avec un fond gris et un texte blanc &quot;Hello World!&quot; sera créée.</p>
-<p>C&#x27;est cette librairie que j&#x27;utilise pour générer automatiquement toutes les previews de mon <a href="https://johackim.com">Digital Garden</a>.</p>]]></content:encoded>
-        </item>
-        <item>
             <title><![CDATA[Mon processus de prise de notes]]></title>
             <description><![CDATA[La méthode Zettelkasten Lorsque je prend des notes, j'utilise en partie la méthode Zettelkasten. Dès que j'ai des idées qui me viennent en tête, je prend des…]]></description>
             <link>https://johackim.com/mon-processus-de-prise-de-notes?utm_source=rss&amp;utm_medium=rss</link>
@@ -8040,7 +8024,7 @@ echo &quot;hello world&quot; &gt; _site/index.html
 <p>Il peut être intégré dans des outils de recherche de torrent comme qBittorrent par exemple.</p>
 <h2>Installation</h2>
 <p>Pour l&#x27;installer avec Docker, exécutez la commande suivante :</p>
-<pre><code class="language-bash">docker run -d --name jackett --restart=always --pull always -v ~/.config/jackett/config:/config -v ~/.config/jackett/downloads:/downloads -p 127.0.0.1:9117:9117 -e PUID=1000 -e PGID=1000 linuxserver/jackett
+<pre><code class="language-bash">docker run -d --name jackett --restart=always --pull always -v ~/.config/jackett:/config -p 127.0.0.1:9117:9117 -e PUID=1000 -e PGID=1000 linuxserver/jackett
 </code></pre>
 <p>Vous pouvez ensuite vous rendre à l&#x27;adresse <a href="http://localhost:9117/">http://localhost:9117/</a> pour ajouter des Trackers torrent.</p>
 <h2>Utilisation avec Flaresolverr</h2>
@@ -8048,7 +8032,7 @@ echo &quot;hello world&quot; &gt; _site/index.html
 <p>Pour démarrer Flaresolverr avec Jackett, exécutez les commandes suivantes :</p>
 <pre><code class="language-bash">docker network create jackett
 docker run -d --name flaresolverr --restart=always --pull always --network jackett -e LOG_LEVEL=info ghcr.io/flaresolverr/flaresolverr:latest
-docker run -d --name jackett --restart=always --pull always --network jackett -v ~/.config/jackett/config:/config -v ~/.config/jackett/downloads:/downloads -p 127.0.0.1:9117:9117 -e PUID=1000 -e PGID=1000 linuxserver/jackett:latest
+docker run -d --name jackett --restart=always --pull always --network jackett -v ~/.config/jackett:/config -p 127.0.0.1:9117:9117 -e PUID=1000 -e PGID=1000 linuxserver/jackett:latest
 </code></pre>
 <p>Et renseignez dans <a href="http://flaresolverr:8191">http://flaresolverr:8191</a> dans le paramètre <code>FlareSolverr API URL</code> sur Jackett.</p>]]></content:encoded>
         </item>
@@ -8765,20 +8749,23 @@ Les <strong>services globaux</strong> ; un seul réplica sera attribué sur chaq
 <pre><code class="language-bash">docker service create -p published=2368,target=2368,mode=host ghost
 </code></pre>
 <p>Vous pouvez accéder à votre application Ghost à l&#x27;adresse : <a href="http://localhost:2368">http://localhost:2368</a></p>
-<p>Pour mettre à jour un service :</p>
+<h2>Mettre à jour un service</h2>
 <pre><code class="language-bash">docker service update --force --image ghost:5 ghost
 </code></pre>
-<p>Pour stopper un service :</p>
+<h2>Stopper un service</h2>
 <pre><code class="language-bash">docker service scale ghost=0
 </code></pre>
-<p>Pour ajouter/modifier une variable d&#x27;environnement :</p>
+<h2>Ajouter/modifier une variable d&#x27;environnement</h2>
 <pre><code class="language-bash">docker service update --env-add NOM_DE_LA_VARIABLE=nouvelle_valeur nom_du_service
 </code></pre>
-<p>Désactiver le healtcheck d&#x27;un service en cours d&#x27;exécution :</p>
+<h2>Désactiver le healtcheck d&#x27;un service en cours d&#x27;exécution</h2>
 <pre><code class="language-bash">docker service update --no-healthcheck &lt;service&gt;
 </code></pre>
-<p>Voir les labels d&#x27;un services :</p>
+<h2>Voir les labels d&#x27;un service</h2>
 <pre><code class="language-bash">docker service inspect --format &#x27;{{json .Spec.Labels}}&#x27; &lt;service&gt;
+</code></pre>
+<h2>Voir les envs d&#x27;un service</h2>
+<pre><code class="language-bash">docker service inspect --format &#x27;{{join .Spec.TaskTemplate.ContainerSpec.Env &quot;\n&quot;}}&#x27; &lt;service&gt;
 </code></pre>]]></content:encoded>
         </item>
         <item>
@@ -9220,6 +9207,9 @@ Démarrez Minecraft avec iris depuis le launcher officiel.
 </code></pre>
 <blockquote class="callout attention"><div class="callout-content"><p>Des petits malin peuvent quand même trouver votre pseudo et rentrez sur votre serveur en se faisant passer par vous.</p></div></blockquote>
 <p>Le mieux reste de restreindre l&#x27;accès au serveur à une liste d&#x27;adresses IP autorisées avec un pare-feu (ex: <a href="https://johackim.com/iptables" title="iptables">iptables</a>).</p>
+<h2>Installer Minecraft sur Arch Linux</h2>
+<pre><code class="language-bash">yay -S --noconfirm minecraft-launcher
+</code></pre>
 <hr/>
 <p>Références :</p>
 <ul>
@@ -9394,6 +9384,14 @@ Couche 3 : <mark>Passages soulignés</mark>
 <li><a href="https://bear.app/">Bear Notes</a></li>
 <li><a href="https://notion.so/">Notion</a></li>
 <li><a href="https://roamresearch.com/">Roam Research</a></li>
+</ul>
+<h2>Livres</h2>
+<ul>
+<li>A System for Writing - Bob Doto</li>
+<li>Sketch Your Mind - Zsolt Viczian</li>
+<li>Digital Zettelkasten - David Kadavy</li>
+<li>Antinet Zettelkasten - Scott P. Scheper</li>
+<li>Comment prendre des notes intelligentes - Sönke Ahrens</li>
 </ul>
 <hr/>
 <p>Références :</p>

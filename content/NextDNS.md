@@ -2,7 +2,7 @@
 title: Nextdns
 permalink: nextdns
 datePublished: 2021-10-17T22:19
-dateUpdated: 2021-10-17T22:19
+dateUpdated: 2026-11-26T15:35
 publish: true
 rss: true
 ---
@@ -36,6 +36,39 @@ sudo nextdns install -config <ID> -auto-activate -report-client-info
 ```
 
 PS : Dans le cas où, la commande de démarrage ne fonctionne pas. Changez la ligne `listen localhost:53` en `127.0.0.1:53` dans le fichier de configuration `/etc/nextdns.conf`.
+
+## Blocklists
+
+Dans l'onglet **Privacy**, deux listes suffisent :
+
+- **NextDNS Ads & Trackers** : activée par défaut, à garder
+- **[HaGeZi](https://github.com/hagezi/dns-blocklists) - Multi Pro** : bloque beaucoup sans casser de sites
+
+Inutile d'en ajouter d'autres : elles se recoupent et bloquent surtout des sites légitimes par erreur.
+
+## Identifier un appareil avec systemd-resolved
+
+Le fichier `/etc/resolv.conf` n'accepte que des IP : impossible d'y mettre le nom de votre appareil.
+
+Il vaut mieux passer par systemd-resolved, qui envoie ce nom à NextDNS de manière chiffrée.
+
+Dans `/etc/systemd/resolved.conf` :
+
+```ini
+[Resolve]
+DNS=45.90.28.0#mon_appareil-<ID>.dns.nextdns.io
+DNSOverTLS=yes
+Domains=~.
+```
+
+Puis faites pointer `/etc/resolv.conf` vers systemd-resolved :
+
+```bash
+echo "nameserver 127.0.0.53" | sudo tee /etc/resolv.conf
+sudo systemctl enable --now systemd-resolved
+```
+
+L'IP indique où se connecter, le nom après `#` indique qui vous êtes.
 
 ## Configurer la page de blocage par défaut
 

@@ -29,32 +29,38 @@ docker service create -p published=2368,target=2368,mode=host ghost
 
 Vous pouvez accéder à votre application Ghost à l'adresse : http://localhost:2368
 
-Pour mettre à jour un service :
+## Mettre à jour un service
 
 ```bash
 docker service update --force --image ghost:5 ghost
 ```
 
-Pour stopper un service :
+## Stopper un service
 
 ```bash
 docker service scale ghost=0
 ```
 
-Pour ajouter/modifier une variable d'environnement :
+## Ajouter/modifier une variable d'environnement
 
 ```bash
 docker service update --env-add NOM_DE_LA_VARIABLE=nouvelle_valeur nom_du_service
 ```
 
-Désactiver le healtcheck d'un service en cours d'exécution :
+## Désactiver le healtcheck d'un service en cours d'exécution
 
 ```bash
 docker service update --no-healthcheck <service>
 ```
 
-Voir les labels d'un services :
+## Voir les labels d'un service
 
 ```bash
 docker service inspect --format '{{json .Spec.Labels}}' <service>
+```
+
+## Voir les envs d'un service
+
+```bash
+docker service inspect --format '{{join .Spec.TaskTemplate.ContainerSpec.Env "\n"}}' <service>
 ```

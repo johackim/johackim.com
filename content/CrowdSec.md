@@ -428,6 +428,12 @@ mv http-probing.yaml http-probing.yaml.bak
 echo $(tail -n1 /var/log/traefik/access.json) | cscli explain --file - --type=json --verbose
 ```
 
+## Lister les decisions ajoutés manuellement
+
+```bash
+cscli decisions list --origin cscli
+```
+
 ## Installer le WAF
 
 Créer `/etc/crowdsec/acquis.d/appsec.yaml` à côté de `traefik.yaml` :

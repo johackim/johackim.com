@@ -18,13 +18,14 @@ Une fois installé, les pubs ne seront plus affichés lorsque vous naviguez sur 
 Et en supplément, vous pouvez installer des listes de blocage dans les paramètres de uBlock avec le bouton "Import" tout en bas :
 
 ```txt
+https://raw.githubusercontent.com/sjhgvr/oisd/main/abp_big.txt
 https://raw.githubusercontent.com/badmojr/1Hosts/master/Lite/adblock.txt
-https://raw.githubusercontent.com/sjhgvr/oisd/refs/heads/main/abp_big.txt
 https://raw.githubusercontent.com/liamengland1/miscfilters/master/antipaywall.txt
 https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/ultimate.txt
 https://raw.githubusercontent.com/yourduskquibbles/webannoyances/master/ultralist.txt
 https://raw.githubusercontent.com/liamengland1/miscfilters/master/amazonannoyances.txt
 https://raw.githubusercontent.com/laylavish/uBlockOrigin-HUGE-AI-Blocklist/main/list.txt
+https://raw.githubusercontent.com/Stevoisiak/Stevos-AI-Blocklist/main/GenAI-Blocklist.txt
 ```
 
 Vous pouvez aussi ajouter des filtres personnalisés comme celui-ci :
