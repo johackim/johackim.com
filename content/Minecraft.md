@@ -119,6 +119,12 @@ Pour restreindre l'accès au serveur à une liste de joueurs autorisés, vous po
 
 Le mieux reste de restreindre l'accès au serveur à une liste d'adresses IP autorisées avec un pare-feu (ex: [[iptables]]).
 
+## Installer Minecraft sur Arch Linux
+
+```bash
+yay -S --noconfirm minecraft-launcher
+```
+
 ---
 
 Références :

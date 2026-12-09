@@ -68,6 +68,14 @@ Mais il existe plein d'autres logiciels :
 - [Notion](https://notion.so/)
 - [Roam Research](https://roamresearch.com/)
 
+## Livres
+
+- A System for Writing - Bob Doto
+- Sketch Your Mind - Zsolt Viczian
+- Digital Zettelkasten - David Kadavy
+- Antinet Zettelkasten - Scott P. Scheper
+- Comment prendre des notes intelligentes - Sönke Ahrens
+
 ---
 
 Références :
